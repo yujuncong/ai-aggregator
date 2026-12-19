@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T18:00:48.157Z",
-  "count": 330,
+  "generatedAt": "2026-12-19T06:00:04.493Z",
+  "count": 308,
   "items": [
     {
       "id": "54329d6fd931",
@@ -37,7 +37,7 @@
       "source": "ecommerce",
       "url": "https://www.producthunt.com/products/vaultite",
       "title": "Vaultite",
-      "summary": "In knowledge base that you and all your AIs write together",
+      "summary": "An knowledge base that you and all your AIs write together",
       "author": "Lucas Takayasu",
       "postedAt": "2026-12-18T04:39:52.000Z",
       "tags": [
@@ -76,6 +76,25 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。"
     },
     {
+      "id": "20abf4ad88cb",
+      "source": "github",
+      "url": "https://github.com/ndragun92/gamedev-craft",
+      "title": "ndragun92/gamedev-craft",
+      "summary": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and oth…",
+      "author": "ndragun92",
+      "postedAt": "2026-12-17T20:44:35Z",
+      "tags": [
+        "ai",
+        "agent",
+        "agents",
+        "claude",
+        "skill"
+      ],
+      "score": 187,
+      "lang": "Python",
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、检索增强生成（RAG）、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 187 颗星。"
+    },
+    {
       "id": "cf558dc487bb",
       "source": "github",
       "url": "https://github.com/ftooling/fcode",
@@ -88,9 +107,9 @@
         "agent",
         "mcp"
       ],
-      "score": 176,
+      "score": 177,
       "lang": "Rust",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Rust）。核心方向：执行框架（Harness）、AI 智能体（Agent）、MCP 协议。承载并运行 AI 任务的框架或环境。当前已获 176 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Rust）。核心方向：执行框架（Harness）、AI 智能体（Agent）、MCP 协议。承载并运行 AI 任务的框架或环境。当前已获 177 颗星。"
     },
     {
       "id": "df2b2356a788",
@@ -292,9 +311,9 @@
         "agents",
         "claude"
       ],
-      "score": 850,
+      "score": 896,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：执行框架（Harness）、AI 智能体（Agent）、Claude 模型。承载并运行 AI 任务的框架或环境。当前已获 850 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：执行框架（Harness）、AI 智能体（Agent）、Claude 模型。承载并运行 AI 任务的框架或环境。当前已获 896 颗星。"
     },
     {
       "id": "9075aa037dd8",
@@ -355,9 +374,9 @@
         "gpt",
         "claude"
       ],
-      "score": 514,
+      "score": 576,
       "lang": "TypeScript",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 TypeScript）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、API 接口。能自主规划并执行任务的 AI 程序。当前已获 514 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 TypeScript）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、API 接口。能自主规划并执行任务的 AI 程序。当前已获 576 颗星。"
     },
     {
       "id": "50b3482792d9",
@@ -398,9 +417,9 @@
       "tags": [
         "ai"
       ],
-      "score": 1998,
+      "score": 2101,
       "lang": "JavaScript",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 JavaScript）。核心方向：大语言模型（LLM）。以文本为核心的大规模神经网络模型。当前已获 1998 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 JavaScript）。核心方向：大语言模型（LLM）。以文本为核心的大规模神经网络模型。当前已获 2101 颗星。"
     },
     {
       "id": "d1c9fb44177d",
@@ -413,8 +432,8 @@
       "tags": [
         "image-text-to-text"
       ],
-      "score": 1329,
-      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1329 次。"
+      "score": 1519,
+      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1519 次。"
     },
     {
       "id": "591a4a945197",
@@ -427,8 +446,8 @@
       "tags": [
         "image-text-to-text"
       ],
-      "score": 481,
-      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 481 次。"
+      "score": 571,
+      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 571 次。"
     },
     {
       "id": "49f8ff41199c",
@@ -458,9 +477,9 @@
         "agents",
         "claude"
       ],
-      "score": 224,
+      "score": 233,
       "lang": "C++",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 C++）。核心方向：AI 智能体（Agent）、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 224 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 C++）。核心方向：AI 智能体（Agent）、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 233 颗星。"
     },
     {
       "id": "05659f62e5eb",
@@ -477,9 +496,9 @@
         "llm",
         "api"
       ],
-      "score": 626,
+      "score": 783,
       "lang": "Java",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Java）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、API 接口。能自主规划并执行任务的 AI 程序。当前已获 626 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Java）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、API 接口。能自主规划并执行任务的 AI 程序。当前已获 783 颗星。"
     },
     {
       "id": "2fc3fec8c887",
@@ -510,9 +529,9 @@
         "agent",
         "agents"
       ],
-      "score": 439,
+      "score": 486,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。当前已获 439 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。当前已获 486 颗星。"
     },
     {
       "id": "93ad5bdf0f81",
@@ -526,9 +545,9 @@
         "claude",
         "skill"
       ],
-      "score": 325,
+      "score": 370,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、技能（Skill）、代码开发。Anthropic 出品的大语言模型。当前已获 325 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、技能（Skill）、代码开发。Anthropic 出品的大语言模型。当前已获 370 颗星。"
     },
     {
       "id": "0b2691f68d6d",
@@ -588,9 +607,41 @@
         "text-generation",
         "gguf"
       ],
-      "score": 465,
+      "score": 510,
       "lang": "gguf",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。社区已点赞 465 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。社区已点赞 510 次。"
+    },
+    {
+      "id": "93e291d94046",
+      "source": "github",
+      "url": "https://github.com/deonmenezes/hinge-skillAll",
+      "title": "deonmenezes/hinge-skillAll",
+      "summary": "A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.",
+      "author": "deonmenezes",
+      "postedAt": "2026-12-16T02:51:27Z",
+      "tags": [
+        "claude",
+        "skill"
+      ],
+      "score": 166,
+      "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：Claude 模型、技能（Skill）、语音能力（Voice）。Anthropic 出品的大语言模型。当前已获 166 颗星。"
+    },
+    {
+      "id": "7e2a1cbed522",
+      "source": "hf",
+      "url": "https://huggingface.co/naklecha/caramel-2",
+      "title": "naklecha/caramel-2",
+      "summary": "语音合成 · mlx · 3.7k downloads",
+      "author": "naklecha",
+      "postedAt": "2026-12-16T01:37:18.000Z",
+      "tags": [
+        "text-to-speech",
+        "safetensors",
+        "audio"
+      ],
+      "score": 278,
+      "lang": "mlx",
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 mlx 库）。核心方向：语音能力（Voice）。语音合成（TTS）或识别（ASR）。社区已点赞 278 次。"
     },
     {
       "id": "03a00e29f8cb",
@@ -620,9 +671,9 @@
         "model",
         "api"
       ],
-      "score": 226,
+      "score": 310,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：大语言模型（LLM）、API 接口。以文本为核心的大规模神经网络模型。当前已获 226 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：大语言模型（LLM）、API 接口。以文本为核心的大规模神经网络模型。当前已获 310 颗星。"
     },
     {
       "id": "a65b00dec160",
@@ -641,6 +692,25 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）、联网搜索（Search）。能自主规划并执行任务的 AI 程序。"
     },
     {
+      "id": "6e93b71e417d",
+      "source": "github",
+      "url": "https://github.com/n4wmachine/creator-distill",
+      "title": "n4wmachine/creator-distill",
+      "summary": "Distill a YouTube creator's channel into a reusable, updatable Markdown knowledge base for AI agents.",
+      "author": "n4wmachine",
+      "postedAt": "2026-12-15T13:47:05Z",
+      "tags": [
+        "ai",
+        "agent",
+        "agents",
+        "claude",
+        "skill"
+      ],
+      "score": 149,
+      "lang": "Python",
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 149 颗星。"
+    },
+    {
       "id": "0c3ecfb527e1",
       "source": "github",
       "url": "https://github.com/0xSero/obliterate-model",
@@ -653,9 +723,9 @@
         "llm",
         "skill"
       ],
-      "score": 182,
+      "score": 183,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 182 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 183 颗星。"
     },
     {
       "id": "8c92564de0c1",
@@ -668,9 +738,9 @@
       "tags": [
         "claude"
       ],
-      "score": 328,
+      "score": 329,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、链上/Web3。Anthropic 出品的大语言模型。当前已获 328 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、链上/Web3。Anthropic 出品的大语言模型。当前已获 329 颗星。"
     },
     {
       "id": "ee2faf57796d",
@@ -700,6 +770,24 @@
       ],
       "score": 14,
       "zh": "Product Hunt 上发布的 AI 相关新产品。"
+    },
+    {
+      "id": "1ffd108d184c",
+      "source": "github",
+      "url": "https://github.com/kendrekaran/glide",
+      "title": "kendrekaran/glide",
+      "summary": "Open-source real-time Mac control by voice or text. Works with Claude Code, DeepSeek, Kimi, OpenRouter, OpenAI, Gemini, Groq, MiniMax, Ollama and more.",
+      "author": "kendrekaran",
+      "postedAt": "2026-12-15T07:32:54Z",
+      "tags": [
+        "ai",
+        "agent",
+        "llm",
+        "claude"
+      ],
+      "score": 158,
+      "lang": "Swift",
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Swift）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 158 颗星。"
     },
     {
       "id": "e9521d7472df",
@@ -818,9 +906,9 @@
         "ai",
         "claude"
       ],
-      "score": 164,
+      "score": 169,
       "lang": "Swift",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Swift）。核心方向：Claude 模型、语音能力（Voice）。Anthropic 出品的大语言模型。当前已获 164 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Swift）。核心方向：Claude 模型、语音能力（Voice）。Anthropic 出品的大语言模型。当前已获 169 颗星。"
     },
     {
       "id": "e0a669861bef",
@@ -847,9 +935,9 @@
       "tags": [
         "claude"
       ],
-      "score": 331,
+      "score": 334,
       "lang": "TypeScript",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 TypeScript）。核心方向：Claude 模型、代码开发。Anthropic 出品的大语言模型。当前已获 331 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 TypeScript）。核心方向：Claude 模型、代码开发。Anthropic 出品的大语言模型。当前已获 334 颗星。"
     },
     {
       "id": "ca50869e4fc8",
@@ -866,9 +954,9 @@
         "claude",
         "model"
       ],
-      "score": 29829,
+      "score": 31330,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 29829 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 31330 颗星。"
     },
     {
       "id": "ae27f26d8661",
@@ -910,9 +998,9 @@
       "tags": [
         "image-to-3d"
       ],
-      "score": 354,
+      "score": 448,
       "lang": "ml-flito",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 ml-flito 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 354 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 ml-flito 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 448 次。"
     },
     {
       "id": "f87eb66bec2e",
@@ -1035,9 +1123,9 @@
         "claude",
         "model"
       ],
-      "score": 1420,
+      "score": 1508,
       "lang": "TypeScript",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 TypeScript）。核心方向：AI 智能体（Agent）、Claude 模型、工作流（Workflow）。能自主规划并执行任务的 AI 程序。当前已获 1420 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 TypeScript）。核心方向：AI 智能体（Agent）、Claude 模型、工作流（Workflow）。能自主规划并执行任务的 AI 程序。当前已获 1508 颗星。"
     },
     {
       "id": "c01dd31f8d59",
@@ -1095,7 +1183,7 @@
       "source": "github",
       "url": "https://github.com/rustyardorg/rustyard",
       "title": "rustyardorg/rustyard",
-      "summary": "Free, open-source app store and package manager for Rust apps. Find Rust alternatives to programs you use (VS Code → Zed, grep → ripgrep) and install them on Wi…",
+      "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
       "author": "rustyardorg",
       "postedAt": "2026-12-14T13:17:13Z",
       "tags": [
@@ -1105,9 +1193,9 @@
         "model",
         "api"
       ],
-      "score": 347,
+      "score": 445,
       "lang": "Rust",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Rust）。核心方向：AI 智能体（Agent）、API 接口、代码开发。能自主规划并执行任务的 AI 程序。当前已获 347 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Rust）。核心方向：AI 智能体（Agent）、API 接口、MCP 协议。能自主规划并执行任务的 AI 程序。当前已获 445 颗星。"
     },
     {
       "id": "73719cab1db7",
@@ -1121,9 +1209,9 @@
         "text-generation",
         "gguf"
       ],
-      "score": 497,
+      "score": 548,
       "lang": "gguf",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。社区已点赞 497 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。社区已点赞 548 次。"
     },
     {
       "id": "7f5f8c25f7e2",
@@ -1137,8 +1225,8 @@
         "image-text-to-text",
         "gguf"
       ],
-      "score": 408,
-      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 408 次。"
+      "score": 449,
+      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 449 次。"
     },
     {
       "id": "a32cfbc7fda9",
@@ -1153,9 +1241,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 580,
+      "score": 619,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 580 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 619 次。"
     },
     {
       "id": "9235ff15c135",
@@ -1171,9 +1259,9 @@
         "claude",
         "skill"
       ],
-      "score": 172,
+      "score": 176,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 172 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 176 颗星。"
     },
     {
       "id": "af71c139e730",
@@ -1263,9 +1351,9 @@
         "claude",
         "skill"
       ],
-      "score": 462,
+      "score": 481,
       "lang": "Shell",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Shell）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 462 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Shell）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 481 颗星。"
     },
     {
       "id": "309a7df92fd1",
@@ -1278,9 +1366,9 @@
       "tags": [
         "claude"
       ],
-      "score": 278,
+      "score": 299,
       "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、代码开发。Anthropic 出品的大语言模型。当前已获 278 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、代码开发。Anthropic 出品的大语言模型。当前已获 299 颗星。"
     },
     {
       "id": "651b80bbc5a2",
@@ -1316,8 +1404,8 @@
         "gpt",
         "prompt"
       ],
-      "score": 204,
-      "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：AI 智能体（Agent）、提示词（Prompt）、GPT 模型。能自主规划并执行任务的 AI 程序。当前已获 204 颗星。"
+      "score": 217,
+      "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：AI 智能体（Agent）、提示词（Prompt）、GPT 模型。能自主规划并执行任务的 AI 程序。当前已获 217 颗星。"
     },
     {
       "id": "03b6cd37fd89",
@@ -1347,9 +1435,9 @@
       "tags": [
         "claude"
       ],
-      "score": 266,
+      "score": 288,
       "lang": "Shell",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Shell）。核心方向：Claude 模型。Anthropic 出品的大语言模型。当前已获 266 颗星。"
+      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Shell）。核心方向：Claude 模型。Anthropic 出品的大语言模型。当前已获 288 颗星。"
     },
     {
       "id": "f38018bc7baa",
@@ -1366,8 +1454,8 @@
         "skill",
         "skills"
       ],
-      "score": 181,
-      "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 181 颗星。"
+      "score": 182,
+      "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。当前已获 182 颗星。"
     },
     {
       "id": "107e81cd0554",
@@ -1430,9 +1518,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 3741,
+      "score": 3877,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 3741 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 3877 次。"
     },
     {
       "id": "8e8124bb026f",
@@ -1748,8 +1836,8 @@
         "audio-text-to-text",
         "safetensors"
       ],
-      "score": 340,
-      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。社区已点赞 340 次。"
+      "score": 380,
+      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。社区已点赞 380 次。"
     },
     {
       "id": "c7f5ac5e32e9",
@@ -1815,9 +1903,9 @@
         "text-to-audio",
         "safetensors"
       ],
-      "score": 1109,
+      "score": 1156,
       "lang": "ace-music",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 ace-music 库）。社区已点赞 1109 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 ace-music 库）。社区已点赞 1156 次。"
     },
     {
       "id": "2b96f32e5eb6",
@@ -1908,6 +1996,23 @@
       "score": 219,
       "lang": "Shell",
       "zh": "GitHub 近期新增的 AI 开源项目（主语言 Shell）。核心方向：Claude 模型、代码开发。Anthropic 出品的大语言模型。当前已获 219 颗星。"
+    },
+    {
+      "id": "17b14033c4f0",
+      "source": "hf",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "title": "meta-models/Muse-Glimmer-1.5-30B",
+      "summary": "图文理解 · transformers · 3 downloads",
+      "author": "meta-models",
+      "postedAt": "2026-12-10T21:32:05.000Z",
+      "tags": [
+        "image-text-to-text",
+        "transformers",
+        "safetensors"
+      ],
+      "score": 367,
+      "lang": "transformers",
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 367 次。"
     },
     {
       "id": "b7a52cb508d5",
@@ -2126,8 +2231,8 @@
         "robotics",
         "safetensors"
       ],
-      "score": 617,
-      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。社区已点赞 617 次。"
+      "score": 640,
+      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。社区已点赞 640 次。"
     },
     {
       "id": "7159df60654a",
@@ -2265,21 +2370,6 @@
       "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、API 接口、Claude 模型。能自主规划并执行任务的 AI 程序。当前已获 399 颗星。"
     },
     {
-      "id": "0b7d24b0b64a",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/writesonic-2",
-      "title": "AI Search Console by Writesonic",
-      "summary": "Search Console for ChatGPT: from mention to conversion",
-      "author": "Samanyou Garg",
-      "postedAt": "2026-12-10T06:01:27.000Z",
-      "tags": [
-        "ai",
-        "gpt"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：GPT 模型、联网搜索（Search）。OpenAI 出品的大语言模型。"
-    },
-    {
       "id": "466dba8d2327",
       "source": "ecommerce",
       "url": "https://www.producthunt.com/products/nico-2",
@@ -2395,26 +2485,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 534,
+      "score": 560,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 534 次。"
-    },
-    {
-      "id": "d907005b11e4",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/camelai",
-      "title": "camelRun by camelAI",
-      "summary": "Spin up reliable AI agents fast. Any model. $0 when idle.",
-      "author": "illiana reed",
-      "postedAt": "2026-12-09T21:47:37.000Z",
-      "tags": [
-        "ai",
-        "agent",
-        "agents",
-        "model"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 560 次。"
     },
     {
       "id": "90d4edbd0805",
@@ -2429,63 +2502,6 @@
       ],
       "score": 14,
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：Claude 模型。Anthropic 出品的大语言模型。"
-    },
-    {
-      "id": "7618c0d236a1",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/tavus",
-      "title": "Tavus PAL Portal",
-      "summary": "In-person AI kiosk that talks, listens and takes orders",
-      "author": "Rohan Chaubey",
-      "postedAt": "2026-12-09T17:58:32.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。"
-    },
-    {
-      "id": "0c2a300a803b",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/g-suite-2",
-      "title": "Gemini Minis",
-      "summary": "An agent model built for privacy and teamwork",
-      "author": "Ankit Sharma",
-      "postedAt": "2026-12-09T17:41:08.000Z",
-      "tags": [
-        "agent",
-        "model"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
-    },
-    {
-      "id": "300d5e604b81",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/paranormal-activity-monitor",
-      "title": "Paranormal Activity Monitor",
-      "summary": "Kill what your agent left running on your Mac.",
-      "author": "Josselin Colletta",
-      "postedAt": "2026-12-09T17:08:37.000Z",
-      "tags": [
-        "agent"
-      ],
-      "score": 13,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
-    },
-    {
-      "id": "29d80b11c7ec",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/encore-3",
-      "title": "Encore",
-      "summary": "Let your agent ship to production in your own cloud",
-      "author": "Chris Messina",
-      "postedAt": "2026-12-09T16:35:46.000Z",
-      "tags": [
-        "agent"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
     },
     {
       "id": "89c2e8142f43",
@@ -2537,34 +2553,6 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：开源（Open Source）。代码公开、可自由使用与改进。"
     },
     {
-      "id": "402dc66f0eb5",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/baton-10",
-      "title": "baton",
-      "summary": "Keep coding when one Claude subscription runs out",
-      "author": "Doğukan Kurnaz",
-      "postedAt": "2026-12-09T14:33:37.000Z",
-      "tags": [
-        "claude"
-      ],
-      "score": 13,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：Claude 模型、代码开发。Anthropic 出品的大语言模型。"
-    },
-    {
-      "id": "ba42daee47af",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/laminary",
-      "title": "Laminary",
-      "summary": "Each team's AI sees pending, in progress, and complete code",
-      "author": "Idan Caspi",
-      "postedAt": "2026-12-09T14:08:48.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：代码开发。生成或修改代码的开发类工具。"
-    },
-    {
       "id": "23f3d8e8d58b",
       "source": "github",
       "url": "https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab",
@@ -2581,24 +2569,6 @@
       ],
       "score": 121,
       "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、检索增强生成（RAG）。能自主规划并执行任务的 AI 程序。当前已获 121 颗星。"
-    },
-    {
-      "id": "0adeef5e0188",
-      "source": "github",
-      "url": "https://github.com/PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-      "title": "PolygonSwordsmanKink/GPT-Crawler-Site-Knowledge",
-      "summary": "GPT Crawler collects website text into knowledge files that can be uploaded to a custom GPT or assistant.",
-      "author": "PolygonSwordsmanKink",
-      "postedAt": "2026-12-09T13:15:11Z",
-      "tags": [
-        "ai",
-        "llm",
-        "gpt",
-        "model",
-        "models"
-      ],
-      "score": 117,
-      "zh": "GitHub 近期新增的 AI 开源项目（语言未标注）。核心方向：大语言模型（LLM）、GPT 模型。以文本为核心的大规模神经网络模型。当前已获 117 颗星。"
     },
     {
       "id": "47f0642a077e",
@@ -2650,20 +2620,6 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）、代码开发。能自主规划并执行任务的 AI 程序。"
     },
     {
-      "id": "600cb7566250",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/minimax",
-      "title": "MiniMax Code",
-      "summary": "Coding harness and desktop agent built for token efficiency",
-      "author": "Zac Zuo",
-      "postedAt": "2026-12-09T09:31:03.000Z",
-      "tags": [
-        "agent"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：执行框架（Harness）、AI 智能体（Agent）、代码开发。承载并运行 AI 任务的框架或环境。"
-    },
-    {
       "id": "31053638cc59",
       "source": "ecommerce",
       "url": "https://www.producthunt.com/products/plivo",
@@ -2677,20 +2633,6 @@
       ],
       "score": 14,
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）、语音能力（Voice）。能自主规划并执行任务的 AI 程序。"
-    },
-    {
-      "id": "78f1567aab90",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/bond-12",
-      "title": "Bond",
-      "summary": "The AI manager for your work",
-      "author": "Garry Tan",
-      "postedAt": "2026-12-09T03:00:50.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。"
     },
     {
       "id": "63c642cc0299",
@@ -2721,9 +2663,9 @@
         "safetensors",
         "multimodal"
       ],
-      "score": 497,
+      "score": 535,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：多模态（Multimodal）、图像生成（Image）。同时处理文本、图像、音频等多种数据。社区已点赞 497 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：多模态（Multimodal）、图像生成（Image）。同时处理文本、图像、音频等多种数据。社区已点赞 535 次。"
     },
     {
       "id": "aebccec4a30d",
@@ -2739,34 +2681,6 @@
       ],
       "score": 14,
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
-    },
-    {
-      "id": "99ae318f9ec5",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/arena-5",
-      "title": "AI Race 2026",
-      "summary": "Relive AI evolving in 2026 & call the winner for 2027",
-      "author": "Cherry Park",
-      "postedAt": "2026-12-08T18:31:52.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 13,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。"
-    },
-    {
-      "id": "a6f9f6be0bef",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/ink-9",
-      "title": "Ink",
-      "summary": "Remove AI slop from text while keeping facts and meaning.",
-      "author": "Erin McGurk",
-      "postedAt": "2026-12-08T17:50:40.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。"
     },
     {
       "id": "6a136993b648",
@@ -2899,9 +2813,9 @@
         "text-generation",
         "gguf"
       ],
-      "score": 439,
+      "score": 485,
       "lang": "gguf",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：代码开发。生成或修改代码的开发类工具。社区已点赞 439 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：代码开发。生成或修改代码的开发类工具。社区已点赞 485 次。"
     },
     {
       "id": "2ae658e36893",
@@ -2982,23 +2896,9 @@
         "safetensors",
         "llm"
       ],
-      "score": 1679,
+      "score": 1713,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：大语言模型（LLM）。以文本为核心的大规模神经网络模型。社区已点赞 1679 次。"
-    },
-    {
-      "id": "41df38cd478e",
-      "source": "ecommerce",
-      "url": "https://www.producthunt.com/products/sky-by-skylark",
-      "title": "Sky by SKYLARK",
-      "summary": "Your AI travel concierge for luxury hotels",
-      "author": "Michael Greenberg",
-      "postedAt": "2026-12-08T00:47:02.000Z",
-      "tags": [
-        "ai"
-      ],
-      "score": 14,
-      "zh": "Product Hunt 上发布的 AI 相关新产品。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：大语言模型（LLM）。以文本为核心的大规模神经网络模型。社区已点赞 1713 次。"
     },
     {
       "id": "9deb805f06c3",
@@ -3042,9 +2942,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 680,
+      "score": 725,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 680 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 725 次。"
     },
     {
       "id": "6bf4dc11a75e",
@@ -3057,9 +2957,9 @@
       "tags": [
         "image-to-image"
       ],
-      "score": 1267,
+      "score": 1315,
       "lang": "diffusion-single-file",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusion-single-file 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1267 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusion-single-file 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1315 次。"
     },
     {
       "id": "2010c207aa98",
@@ -3319,9 +3219,9 @@
         "video",
         "safetensors"
       ],
-      "score": 94,
+      "score": 95,
       "lang": "comfyui",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 comfyui 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 94 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 comfyui 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 95 次。"
     },
     {
       "id": "d96c725aceaa",
@@ -3338,63 +3238,6 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。"
     },
     {
-      "id": "843534fc894e",
-      "source": "github",
-      "url": "https://github.com/yoorrard/hangeul-gosu",
-      "title": "yoorrard/hangeul-gosu",
-      "summary": "한글(HWPX) 문서를 AI로 제작하고 점검하는 오픈소스 도구. 보고서·계획서·제안서·안내문의 표·도식·그래프를 한글 표와 도형으로 그리고, 쪽을 아래까지 채우고, 문장·수치·개인정보를 점검합니다. Claude 스킬, ChatGPT·Gemini·MCP 지원",
-      "author": "yoorrard",
-      "postedAt": "2026-12-06T13:43:54Z",
-      "tags": [
-        "ai",
-        "gpt",
-        "claude",
-        "skill",
-        "skills"
-      ],
-      "score": 147,
-      "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：Claude 模型、GPT 模型、MCP 协议。Anthropic 出品的大语言模型。当前已获 147 颗星。"
-    },
-    {
-      "id": "0c798cf014f7",
-      "source": "github",
-      "url": "https://github.com/LucasLuchetta/GeoMeshy",
-      "title": "LucasLuchetta/GeoMeshy",
-      "summary": "Game-ready 3D models written as code by AI agents. No image or 3D generators, no Blender, no GPU.",
-      "author": "LucasLuchetta",
-      "postedAt": "2026-12-06T11:59:50Z",
-      "tags": [
-        "ai",
-        "agent",
-        "agents",
-        "model",
-        "models"
-      ],
-      "score": 167,
-      "lang": "Rust",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Rust）。核心方向：AI 智能体（Agent）、图像生成（Image）、代码开发。能自主规划并执行任务的 AI 程序。当前已获 167 颗星。"
-    },
-    {
-      "id": "3f9c9b4972b4",
-      "source": "github",
-      "url": "https://github.com/kaomei/explainer-video",
-      "title": "kaomei/explainer-video",
-      "summary": "Turn one prompt into 1080p 3D launch videos & faceless YouTube explainers at $0 API cost — 100 pure-code styles (Three.js, WebGL, Canvas) for Claude Code, Codex…",
-      "author": "kaomei",
-      "postedAt": "2026-12-06T11:32:02Z",
-      "tags": [
-        "ai",
-        "agent",
-        "claude",
-        "api",
-        "automation"
-      ],
-      "score": 251,
-      "lang": "HTML",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 HTML）。核心方向：AI 智能体（Agent）、提示词（Prompt）、自动化（Automation）。能自主规划并执行任务的 AI 程序。当前已获 251 颗星。"
-    },
-    {
       "id": "ab61e0cd89cc",
       "source": "ecommerce",
       "url": "https://www.producthunt.com/products/agent-by-tarrasmart",
@@ -3409,98 +3252,6 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
     },
     {
-      "id": "7a799f92cf72",
-      "source": "github",
-      "url": "https://github.com/d3xvn/pawn",
-      "title": "d3xvn/pawn",
-      "summary": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-      "author": "d3xvn",
-      "postedAt": "2026-12-06T10:39:07Z",
-      "tags": [
-        "ai",
-        "llm",
-        "benchmark"
-      ],
-      "score": 364,
-      "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：大语言模型（LLM）、评估与基准测试（Evaluation）、联网搜索（Search）。以文本为核心的大规模神经网络模型。当前已获 364 颗星。"
-    },
-    {
-      "id": "f1afac6da98e",
-      "source": "github",
-      "url": "https://github.com/mingzi206-gh/GemBridge",
-      "title": "mingzi206-gh/GemBridge",
-      "summary": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and auto…",
-      "author": "mingzi206-gh",
-      "postedAt": "2026-12-06T10:15:39Z",
-      "tags": [
-        "ai",
-        "agent",
-        "agents",
-        "claude",
-        "mcp"
-      ],
-      "score": 398,
-      "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、Claude 模型、MCP 协议。能自主规划并执行任务的 AI 程序。当前已获 398 颗星。"
-    },
-    {
-      "id": "3f38c865a296",
-      "source": "github",
-      "url": "https://github.com/Eas00000n/persona-loop",
-      "title": "Eas00000n/persona-loop",
-      "summary": "把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human.",
-      "author": "Eas00000n",
-      "postedAt": "2026-12-06T09:39:11Z",
-      "tags": [
-        "ai",
-        "agent",
-        "llm",
-        "claude",
-        "chatbot"
-      ],
-      "score": 175,
-      "lang": "Python",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Python）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、聊天机器人（Chatbot）。能自主规划并执行任务的 AI 程序。当前已获 175 颗星。"
-    },
-    {
-      "id": "9bd1593e05f6",
-      "source": "github",
-      "url": "https://github.com/HKUDS/Game-Anything",
-      "title": "HKUDS/Game-Anything",
-      "summary": "Game-Anything: Play Games. Learn Anything",
-      "author": "HKUDS",
-      "postedAt": "2026-12-06T05:12:35Z",
-      "tags": [
-        "ai",
-        "agent",
-        "agents",
-        "llm"
-      ],
-      "score": 6284,
-      "lang": "JavaScript",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 JavaScript）。核心方向：AI 智能体（Agent）、大语言模型（LLM）。能自主规划并执行任务的 AI 程序。当前已获 6284 颗星。"
-    },
-    {
-      "id": "50c397dbde65",
-      "source": "github",
-      "url": "https://github.com/gogoymh/ontology-anything",
-      "title": "gogoymh/ontology-anything",
-      "summary": "Turn any data (text, PDF, Office, HWP, images, audio, video) into a verified, schema-grounded ontology with provenance — stateless Rust CLI, HTTP & gRPC engine.",
-      "author": "gogoymh",
-      "postedAt": "2026-12-06T03:33:08Z",
-      "tags": [
-        "ai",
-        "agent",
-        "agents",
-        "llm",
-        "rag"
-      ],
-      "score": 127,
-      "lang": "Rust",
-      "zh": "GitHub 近期新增的 AI 开源项目（主语言 Rust）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、检索增强生成（RAG）。能自主规划并执行任务的 AI 程序。当前已获 127 颗星。"
-    },
-    {
       "id": "eaeb72e5246a",
       "source": "hf",
       "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
@@ -3513,9 +3264,9 @@
         "gguf",
         "quantization"
       ],
-      "score": 2456,
+      "score": 2489,
       "lang": "gguf",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 2456 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 2489 次。"
     },
     {
       "id": "5e3619eb7156",
@@ -3563,21 +3314,6 @@
       "score": 470,
       "lang": "trellis",
       "zh": "Hugging Face 上热门的 AI 开源模型（基于 trellis 库）。社区已点赞 470 次。"
-    },
-    {
-      "id": "e501b07f3f1d",
-      "source": "hf",
-      "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-      "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
-      "summary": "safetensors · 0 downloads",
-      "author": "sliderforthewin",
-      "postedAt": "2026-12-05T00:03:40.000Z",
-      "tags": [
-        "safetensors"
-      ],
-      "score": 543,
-      "lang": "safetensors",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 safetensors 库）。社区已点赞 543 次。"
     },
     {
       "id": "560bceb59b33",
@@ -3628,9 +3364,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 300,
+      "score": 329,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：联网搜索（Search）、图像生成（Image）。让 AI 检索实时信息再作答。社区已点赞 300 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：联网搜索（Search）、图像生成（Image）。让 AI 检索实时信息再作答。社区已点赞 329 次。"
     },
     {
       "id": "9a98d2214c95",
@@ -3645,9 +3381,9 @@
         "gguf",
         "quantization"
       ],
-      "score": 1510,
+      "score": 1562,
       "lang": "gguf",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1510 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1562 次。"
     },
     {
       "id": "f3396d4059f4",
@@ -3724,23 +3460,6 @@
       "zh": "Hugging Face 上热门的 AI 开源模型（基于 basalt 库）。社区已点赞 820 次。"
     },
     {
-      "id": "3cdadfb7b37a",
-      "source": "hf",
-      "url": "https://huggingface.co/black-forest-labs/flung-8b",
-      "title": "black-forest-labs/flung-8b",
-      "summary": "文本生成 · transformers · 4.9k downloads",
-      "author": "black-forest-labs",
-      "postedAt": "2026-12-04T09:17:50.000Z",
-      "tags": [
-        "text-generation",
-        "transformers",
-        "safetensors"
-      ],
-      "score": 590,
-      "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。社区已点赞 590 次。"
-    },
-    {
       "id": "b910c58a9786",
       "source": "ecommerce",
       "url": "https://www.producthunt.com/products/own-page",
@@ -3767,9 +3486,9 @@
         "gguf",
         "safetensors"
       ],
-      "score": 4209,
+      "score": 4291,
       "lang": "gguf",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 4209 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 gguf 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 4291 次。"
     },
     {
       "id": "506e8ec99f1d",
@@ -3817,6 +3536,21 @@
       ],
       "score": 14,
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
+    },
+    {
+      "id": "d5fcf5f5e956",
+      "source": "hf",
+      "url": "https://huggingface.co/Comfy-Org/Direct3D-v3",
+      "title": "Comfy-Org/Direct3D-v3",
+      "summary": "image-to-3d · diffusion-single-file · 62.9k downloads",
+      "author": "Comfy-Org",
+      "postedAt": "2026-12-03T16:38:36.000Z",
+      "tags": [
+        "image-to-3d"
+      ],
+      "score": 359,
+      "lang": "diffusion-single-file",
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusion-single-file 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 359 次。"
     },
     {
       "id": "169b3596e4bf",
@@ -3874,25 +3608,8 @@
         "image-text-to-text",
         "gguf"
       ],
-      "score": 4272,
-      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 4272 次。"
-    },
-    {
-      "id": "9d48334cf29e",
-      "source": "hf",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-      "title": "Qwen/Qwen4-35B-A3B-FP8",
-      "summary": "图文理解 · transformers · 173.2k downloads",
-      "author": "Qwen",
-      "postedAt": "2026-12-03T02:46:44.000Z",
-      "tags": [
-        "image-text-to-text",
-        "transformers",
-        "safetensors"
-      ],
-      "score": 983,
-      "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 983 次。"
+      "score": 4338,
+      "zh": "Hugging Face 上热门的 AI 开源模型（库未标注）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 4338 次。"
     },
     {
       "id": "c4d83123aa24",
@@ -3907,9 +3624,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 10504,
+      "score": 10617,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 10504 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 10617 次。"
     },
     {
       "id": "73de6e087cd4",
@@ -3987,9 +3704,9 @@
         "video",
         "safetensors"
       ],
-      "score": 821,
+      "score": 855,
       "lang": "vidu-s3",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 vidu-s3 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 821 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 vidu-s3 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 855 次。"
     },
     {
       "id": "6fc06912bb14",
@@ -4036,9 +3753,9 @@
         "diffusers",
         "safetensors"
       ],
-      "score": 1350,
+      "score": 1376,
       "lang": "diffusers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1350 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 1376 次。"
     },
     {
       "id": "4915959c5105",
@@ -4069,40 +3786,6 @@
       ],
       "score": 14,
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
-    },
-    {
-      "id": "81bbcddb62b0",
-      "source": "hf",
-      "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
-      "title": "google/medgemma-2-26B-A4B-it",
-      "summary": "图文理解 · transformers · 10.8k downloads",
-      "author": "google",
-      "postedAt": "2026-12-01T10:30:53.000Z",
-      "tags": [
-        "image-text-to-text",
-        "transformers",
-        "safetensors"
-      ],
-      "score": 879,
-      "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 879 次。"
-    },
-    {
-      "id": "e9c0f71f90c5",
-      "source": "hf",
-      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-      "title": "google/medgemma-2-E4B-it",
-      "summary": "any-to-any · transformers · 11.4k downloads",
-      "author": "google",
-      "postedAt": "2026-12-01T10:29:45.000Z",
-      "tags": [
-        "any-to-any",
-        "transformers",
-        "safetensors"
-      ],
-      "score": 759,
-      "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。社区已点赞 759 次。"
     },
     {
       "id": "5d4ff14de745",
@@ -4184,22 +3867,6 @@
       "zh": "Product Hunt 上发布的 AI 相关新产品。主打方向：AI 智能体（Agent）。能自主规划并执行任务的 AI 程序。"
     },
     {
-      "id": "c7640c254724",
-      "source": "hf-video",
-      "url": "https://huggingface.co/PedroMarinhoDev/Kandinsky-SR-ComfyUI",
-      "title": "PedroMarinhoDev/Kandinsky-SR-ComfyUI",
-      "summary": "视频转视频 · comfyui · 0 downloads",
-      "author": "PedroMarinhoDev",
-      "postedAt": "2026-11-26T08:39:33.000Z",
-      "tags": [
-        "video-to-video",
-        "video"
-      ],
-      "score": 105,
-      "lang": "comfyui",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 comfyui 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 105 次。"
-    },
-    {
       "id": "3cf2942cb4b5",
       "source": "hf",
       "url": "https://huggingface.co/facebook/grog3d",
@@ -4260,9 +3927,9 @@
         "transformers",
         "safetensors"
       ],
-      "score": 3474,
+      "score": 3502,
       "lang": "transformers",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 3474 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 transformers 库）。核心方向：图像生成（Image）。根据文字描述生成图片。社区已点赞 3502 次。"
     },
     {
       "id": "d9b61aec5685",
@@ -4276,9 +3943,9 @@
         "image-to-video",
         "video"
       ],
-      "score": 294,
+      "score": 295,
       "lang": "comfyui",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 comfyui 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 294 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 comfyui 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 295 次。"
     },
     {
       "id": "8bc70044c369",
@@ -4357,9 +4024,9 @@
         "video-to-video",
         "video"
       ],
-      "score": 65,
+      "score": 66,
       "lang": "minimax-h3",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 minimax-h3 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 65 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 minimax-h3 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 66 次。"
     },
     {
       "id": "45cf512c94a4",
@@ -4390,9 +4057,9 @@
         "safetensors",
         "pytorch"
       ],
-      "score": 275,
+      "score": 321,
       "lang": "vllm",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 vllm 库）。核心方向：大语言模型（LLM）。以文本为核心的大规模神经网络模型。社区已点赞 275 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 vllm 库）。核心方向：大语言模型（LLM）。以文本为核心的大规模神经网络模型。社区已点赞 321 次。"
     },
     {
       "id": "36663ad58016",
@@ -4408,9 +4075,9 @@
         "diffusers",
         "safetensors"
       ],
-      "score": 409,
+      "score": 410,
       "lang": "diffusers",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 diffusers 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 409 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 diffusers 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 410 次。"
     },
     {
       "id": "3daaf6510482",
@@ -4472,25 +4139,9 @@
         "video-to-video",
         "video"
       ],
-      "score": 892,
+      "score": 893,
       "lang": "diffusion-single-file",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 diffusion-single-file 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 892 次。"
-    },
-    {
-      "id": "1977244ed9f4",
-      "source": "hf-video",
-      "url": "https://huggingface.co/Lightricks/LTX-2.5-22b-IC-LoRA-Layout-To-Render",
-      "title": "Lightricks/LTX-2.5-22b-IC-LoRA-Layout-To-Render",
-      "summary": "视频转视频 · ltx · 27.0k downloads",
-      "author": "Lightricks",
-      "postedAt": "2026-09-22T09:48:27.000Z",
-      "tags": [
-        "video-to-video",
-        "video"
-      ],
-      "score": 215,
-      "lang": "ltx",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 ltx 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 215 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 diffusion-single-file 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 893 次。"
     },
     {
       "id": "4de8a1067a6b",
@@ -4504,9 +4155,9 @@
         "image-to-video",
         "video"
       ],
-      "score": 1003,
+      "score": 1001,
       "lang": "minimax-h3",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 minimax-h3 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 1003 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 minimax-h3 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 1001 次。"
     },
     {
       "id": "2be45ae63572",
@@ -4538,8 +4189,8 @@
         "image-text-to-video",
         "video"
       ],
-      "score": 1268,
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（库未标注）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 1268 次。"
+      "score": 1269,
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（库未标注）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 1269 次。"
     },
     {
       "id": "77aa051286af",
@@ -4572,9 +4223,9 @@
         "diffusers",
         "safetensors"
       ],
-      "score": 7430,
+      "score": 7465,
       "lang": "minimax-h3",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 minimax-h3 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 7430 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 minimax-h3 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 7465 次。"
     },
     {
       "id": "0f82f7e9f3db",
@@ -4587,9 +4238,9 @@
       "tags": [
         "image-to-video"
       ],
-      "score": 16168,
+      "score": 16244,
       "lang": "diffusion-single-file",
-      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusion-single-file 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 16168 次。"
+      "zh": "Hugging Face 上热门的 AI 开源模型（基于 diffusion-single-file 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 16244 次。"
     },
     {
       "id": "31c798afb490",
@@ -4603,9 +4254,9 @@
         "image-to-video",
         "video"
       ],
-      "score": 16168,
+      "score": 16244,
       "lang": "diffusion-single-file",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 diffusion-single-file 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 16168 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 diffusion-single-file 库）。核心方向：视频生成（Video）、图像生成（Image）。根据文字/图片生成视频。社区已点赞 16244 次。"
     },
     {
       "id": "b2857111cfff",
@@ -4657,8 +4308,8 @@
         "llm",
         "claude"
       ],
-      "score": 215924,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 215924。"
+      "score": 216158,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 216158。"
     },
     {
       "id": "4dd2a725215c",
@@ -4674,8 +4325,8 @@
         "skill",
         "skills"
       ],
-      "score": 67023,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 67023。"
+      "score": 67069,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 67069。"
     },
     {
       "id": "1d7f7901a3a3",
@@ -4691,8 +4342,8 @@
         "skill",
         "skills"
       ],
-      "score": 39412,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：Claude 模型、技能（Skill）、代码开发。Anthropic 出品的大语言模型。站点收录 star 约 39412。"
+      "score": 39534,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：Claude 模型、技能（Skill）、代码开发。Anthropic 出品的大语言模型。站点收录 star 约 39534。"
     },
     {
       "id": "84fcc937e823",
@@ -4709,8 +4360,8 @@
         "claude",
         "opensource"
       ],
-      "score": 112711,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、开源（Open Source）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 112711。"
+      "score": 112745,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、开源（Open Source）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 112745。"
     },
     {
       "id": "d204dbab4c15",
@@ -4727,8 +4378,8 @@
         "skill",
         "skills"
       ],
-      "score": 32516,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 32516。"
+      "score": 32532,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 32532。"
     },
     {
       "id": "304458eb5798",
@@ -4745,8 +4396,8 @@
         "copilot",
         "skill"
       ],
-      "score": 82845,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、编程助手（Copilot）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 82845。"
+      "score": 82895,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、编程助手（Copilot）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 82895。"
     },
     {
       "id": "01f30055e1c0",
@@ -4763,8 +4414,8 @@
         "llm",
         "claude"
       ],
-      "score": 112110,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 112110。"
+      "score": 112197,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 112197。"
     },
     {
       "id": "892d52314ada",
@@ -4781,8 +4432,8 @@
         "skill",
         "skills"
       ],
-      "score": 503809,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 503809。"
+      "score": 504132,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 504132。"
     },
     {
       "id": "fac769a11d73",
@@ -4799,8 +4450,8 @@
         "claude",
         "model"
       ],
-      "score": 40741,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 40741。"
+      "score": 40753,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 40753。"
     },
     {
       "id": "72dc3bfbc7f8",
@@ -4817,8 +4468,8 @@
         "skill",
         "skills"
       ],
-      "score": 89338,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 89338。"
+      "score": 89397,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 89397。"
     },
     {
       "id": "28b712c1f098",
@@ -4834,8 +4485,8 @@
         "skill",
         "skills"
       ],
-      "score": 66584,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 66584。"
+      "score": 66682,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 66682。"
     },
     {
       "id": "065bcc47bdcc",
@@ -4852,8 +4503,8 @@
         "claude",
         "copilot"
       ],
-      "score": 96940,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、编程助手（Copilot）。能自主规划并执行任务的 AI 程序。站点收录 star 约 96940。"
+      "score": 96977,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、编程助手（Copilot）。能自主规划并执行任务的 AI 程序。站点收录 star 约 96977。"
     },
     {
       "id": "b299e2b1b31f",
@@ -4888,8 +4539,8 @@
         "claude",
         "skill"
       ],
-      "score": 144820,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 144820。"
+      "score": 144897,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 144897。"
     },
     {
       "id": "1ed1beaefc22",
@@ -4906,8 +4557,8 @@
         "claude",
         "skill"
       ],
-      "score": 110026,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 110026。"
+      "score": 110240,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 110240。"
     },
     {
       "id": "45017897471c",
@@ -4924,8 +4575,8 @@
         "llm",
         "claude"
       ],
-      "score": 122881,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 122881。"
+      "score": 122973,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 122973。"
     },
     {
       "id": "7b0898d011d4",
@@ -4942,8 +4593,8 @@
         "claude",
         "skill"
       ],
-      "score": 130925,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 130925。"
+      "score": 131089,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 131089。"
     },
     {
       "id": "9494766d95e3",
@@ -4960,8 +4611,8 @@
         "claude",
         "skill"
       ],
-      "score": 125611,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 125611。"
+      "score": 125666,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 125666。"
     },
     {
       "id": "ed41a741ade4",
@@ -4978,8 +4629,8 @@
         "automation",
         "skill"
       ],
-      "score": 85597,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、自动化（Automation）。能自主规划并执行任务的 AI 程序。站点收录 star 约 85597。"
+      "score": 85728,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、自动化（Automation）。能自主规划并执行任务的 AI 程序。站点收录 star 约 85728。"
     },
     {
       "id": "613bc081ce52",
@@ -4996,8 +4647,8 @@
         "gpt",
         "claude"
       ],
-      "score": 82111,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 82111。"
+      "score": 82231,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 82231。"
     },
     {
       "id": "0583752991d4",
@@ -5014,8 +4665,8 @@
         "claude",
         "automation"
       ],
-      "score": 67042,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、自动化（Automation）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 67042。"
+      "score": 67119,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、自动化（Automation）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 67119。"
     },
     {
       "id": "2eca17d96322",
@@ -5032,8 +4683,8 @@
         "claude",
         "skill"
       ],
-      "score": 59239,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、GPT 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 59239。"
+      "score": 59279,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、GPT 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 59279。"
     },
     {
       "id": "1640c596d468",
@@ -5050,8 +4701,8 @@
         "gpt",
         "claude"
       ],
-      "score": 71573,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、提示词（Prompt）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 71573。"
+      "score": 71583,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、提示词（Prompt）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 71583。"
     },
     {
       "id": "c42ad3ae4d8c",
@@ -5067,8 +4718,8 @@
         "skill",
         "skills"
       ],
-      "score": 128072,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、技能（Skill）、代码开发。能自主规划并执行任务的 AI 程序。站点收录 star 约 128072。"
+      "score": 128219,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、技能（Skill）、代码开发。能自主规划并执行任务的 AI 程序。站点收录 star 约 128219。"
     },
     {
       "id": "a5683e60438d",
@@ -5085,8 +4736,8 @@
         "claude",
         "skill"
       ],
-      "score": 38212,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 38212。"
+      "score": 38225,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 38225。"
     },
     {
       "id": "9da4a7d0e2d6",
@@ -5121,8 +4772,8 @@
         "skill",
         "skills"
       ],
-      "score": 60924,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 60924。"
+      "score": 60954,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、Claude 模型、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 60954。"
     },
     {
       "id": "a0721e607a2e",
@@ -5139,8 +4790,8 @@
         "claude",
         "automation"
       ],
-      "score": 81860,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、自动化（Automation）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 81860。"
+      "score": 81876,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、自动化（Automation）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 81876。"
     },
     {
       "id": "aaccc4d386aa",
@@ -5155,8 +4806,8 @@
         "skill",
         "skills"
       ],
-      "score": 209343,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 209343。"
+      "score": 209601,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、技能（Skill）。能自主规划并执行任务的 AI 程序。站点收录 star 约 209601。"
     },
     {
       "id": "56d54b40371c",
@@ -5173,8 +4824,8 @@
         "claude",
         "rag"
       ],
-      "score": 123326,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、检索增强生成（RAG）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 123326。"
+      "score": 123377,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、检索增强生成（RAG）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 123377。"
     },
     {
       "id": "a70fe64e3428",
@@ -5191,8 +4842,8 @@
         "claude",
         "copilot"
       ],
-      "score": 43918,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、编程助手（Copilot）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 43918。"
+      "score": 43930,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、编程助手（Copilot）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 43930。"
     },
     {
       "id": "f1111486705a",
@@ -5208,9 +4859,9 @@
         "diffusers",
         "safetensors"
       ],
-      "score": 1225,
+      "score": 1232,
       "lang": "wan2.2",
-      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 wan2.2 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 1225 次。"
+      "zh": "Hugging Face 上热门的 AI 视频开源模型（基于 wan2.2 库）。核心方向：视频生成（Video）。根据文字/图片生成视频。社区已点赞 1232 次。"
     },
     {
       "id": "2ce470ed0bba",
@@ -5297,8 +4948,8 @@
         "llm",
         "claude"
       ],
-      "score": 60293,
-      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 60293。"
+      "score": 60328,
+      "zh": "DiscoverAISkills 收录的热门 AI 技能榜（按 GitHub star 排序）。核心方向：AI 智能体（Agent）、大语言模型（LLM）、Claude 模型。能自主规划并执行任务的 AI 程序。站点收录 star 约 60328。"
     },
     {
       "id": "e7db5ecc3723",
